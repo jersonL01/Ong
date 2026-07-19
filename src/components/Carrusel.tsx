@@ -1,27 +1,28 @@
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, Heart } from "lucide-react";
 
+import gatoh1 from "../assets/gatoh1.jpg";
+import perroh2 from "../assets/perroh2.jpg";
+import perroh1 from "../assets/perroh1.jpg";
+
 const slides = [
   {
     title: "Rescatamos vidas",
     description:
       "Brindamos una segunda oportunidad a perros y gatos abandonados, ofreciéndoles atención, alimento y mucho amor.",
-    image:
-      "https://images.unsplash.com/photo-1517849845537-4d257902454a",
+    image: gatoh1,
   },
   {
     title: "Cada adopción cambia una historia",
     description:
       "Conectamos animales rescatados con familias responsables que les entregan un hogar para siempre.",
-    image:
-      "https://images.unsplash.com/photo-1518717758536-85ae29035b6d",
+    image: perroh2,
   },
   {
     title: "Tu ayuda salva vidas",
     description:
       "Gracias a las donaciones y al trabajo de nuestros voluntarios podemos seguir rescatando animales.",
-    image:
-      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b",
+    image: perroh1,
   },
 ];
 

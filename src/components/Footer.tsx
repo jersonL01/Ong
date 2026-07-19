@@ -35,11 +35,6 @@ const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="/voluntariado" className="hover:text-white transition-colors">
-                  Voluntariado
-                </a>
-              </li>
-              <li>
                 <a href="/contacto" className="hover:text-white transition-colors">
                   Contacto
                 </a>
@@ -59,16 +54,6 @@ const Footer: React.FC = () => {
               <li>
                 <a href="/esterilizaciones" className="hover:text-white transition-colors">
                   Esterilizaciones
-                </a>
-              </li>
-              <li>
-                <a href="/transparencia" className="hover:text-white transition-colors">
-                  Transparencia y uso de fondos
-                </a>
-              </li>
-              <li>
-                <a href="/faq" className="hover:text-white transition-colors">
-                  Preguntas frecuentes
                 </a>
               </li>
             </ul>
